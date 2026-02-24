@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Luigi's Italian Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Authentic Italian cuisine at Luigi's Italian Restaurant. Fresh pasta, wood-fired pizza, and family traditions.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <h1>Luigi's Italian Restaurant</h1>
+    </div>
+    <nav>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Authentic Italian Flavor</h2>
+        <p>Fresh pasta. Wood-fired pizza. Family tradition.</p>
+    </div>
+</section>
+<section class="features" id="menu">
+    <h2>Our Specialties</h2>
+    <div class="card">
+        <img src="images/pasta.jpg" alt="Plate of homemade Italian pasta">
+        <h3>Fresh Pasta</h3>
+        <p>Handcrafted daily using traditional Italian recipes.</p>
+    </div>
+    <div class="card">
+        <img src="images/pizza.jpg" alt="Wood-fired pizza with basil and mozzarella">
+        <h3>Wood-Fired Pizza</h3>
+        <p>Stone oven baked with imported cheeses and fresh herbs.</p>
+    </div>
+    <div class="card">
+        <img src="images/dessert.jpg" alt="Classic Italian tiramisu dessert">
+        <h3>Tiramisu</h3>
+        <p>Rich espresso flavor layered with mascarpone cream.</p>
+    </div>
+</section>
+<section class="about" id="about">
+    <h2>About Luigi's</h2>
+    <p>
+        For over 30 years, Luigi's Italian Restaurant has brought authentic Italian
+        cuisine to the community. Our recipes are inspired by generations of family
+        tradition, using only the freshest ingredients.
+    </p>
+</section>
+<footer id="contact">
+    <p>📍 123 Main Street, Raleigh, NC</p>
+    <p>📞 (555) 123-4567</p>
+    <p>© 2026 Luigi's Italian Restaurant</p>
+</footer>
+</body>
+</html>
